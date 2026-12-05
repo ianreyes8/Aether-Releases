@@ -8,11 +8,11 @@
 
 ---
 
-## 📥 Descargas e Instalación
+## Descargas e Instalación
 
 Este repositorio funciona exclusivamente como canal oficial de distribución y lanzamientos (**Releases**) del juego.
 
-👉 **[Ir a la última versión disponible (Releases)](../../releases/latest)**
+**[Ir a la última versión disponible (Releases)](../../releases/latest)**
 
 ### Android (`.apk`)
 1. Entra a la sección de **[Releases](../../releases/latest)** y descarga el archivo `.apk` de la versión más reciente.
@@ -27,7 +27,7 @@ Este repositorio funciona exclusivamente como canal oficial de distribución y l
 
 ---
 
-## ✨ Características principales
+## Características principales
 
 - **Movimiento de precisión:** salto, salto de pared (*wall-jump*), doble salto, *dash* y rebote *pogo*.
 - **Exploración profunda:** 6 mundos interconectados con salas secretas, santuarios y desafíos.
