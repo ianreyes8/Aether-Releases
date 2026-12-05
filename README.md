@@ -1,7 +1,7 @@
 # Aether: La Cumbre de los Ancestros
 
 <p align="center">
-  <img src="public/branding/aether-logo-pc.jpg" alt="Logotipo de Aether" width="420" />
+  <img width="1376" height="768" alt="aether-logo-pc" src="https://github.com/user-attachments/assets/d30d2b24-d4a5-4a67-bbc6-e40c4eb0bf80" />
 </p>
 
 **Aether: La Cumbre de los Ancestros** es una aventura de plataformas 2D con exploración Metroidvania y estética pixel art. Está diseñada para jugarse en celulares, tablets y computadoras, con soporte completo para pantalla táctil, teclado y mandos. Explora sus 6 mundos interconectados, descubre habilidades, combate enemigos y supera desafíos sin daño mientras avanzas por la historia.
